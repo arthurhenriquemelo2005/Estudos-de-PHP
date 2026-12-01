@@ -29,6 +29,7 @@
                 <th>Descrição</th>
                 <th>Preço</th>
                 <th>Quantidade</th>
+                <th>Categoria</th>
                 <th>Ações</th>
             </tr>
 
@@ -39,6 +40,7 @@
                 <td><?= htmlspecialchars($produto['descricao']) ?></td>
                 <td><?= htmlspecialchars($produto['preco']) ?></td>
                 <td><?= htmlspecialchars($produto['quantidade']) ?></td>
+                <td><?= htmlspecialchars($produto['id_categoria']) ?></td>
                 
                 <td>
                     <a href="editarProdutos.php?id_produto=<?= (int) $produto['id_produto'] ?>">Editar</a>

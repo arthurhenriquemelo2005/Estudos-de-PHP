@@ -1,5 +1,7 @@
 <?php 
 
+    $env = parse_ini_file(dirname(__DIR__) . ".env");
+
     $servidor = 'localhost';
     $nome = 'estoque';
     $usuario = 'root';

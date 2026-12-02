@@ -18,9 +18,8 @@ Meu objetivo é desenvolver uma base sólida em PHP, compreendendo não apenas a
 | `04-Atividades` | Exercícios, atividades práticas e simulado SAEP. |
 | `05-Formularios` | Formulários HTML e processamento de dados com PHP. |
 | `06-Upload-de-Arquivos` | Envio e gerenciamento de arquivos e imagens. |
-| `07-Banco-de-Dados` | Estudos e práticas de banco de dados. |
-| `08-Composer-e-APIs` | Gerenciamento de dependências e consumo de APIs. |
-| `09-Projetos` | Projetos desenvolvidos durante minha jornada de aprendizado. |
+| `07-Composer-e-APIs` | Gerenciamento de dependências e consumo de APIs. |
+| `08-Projetos` | Projetos desenvolvidos durante minha jornada de aprendizado. |
 
 ---
 
